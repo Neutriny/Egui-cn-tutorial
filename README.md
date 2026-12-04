@@ -2,6 +2,8 @@
 
 这是一个关于 egui 的中文教程项目，使用 [MkDocs Material](https://squidfunk.github.io/mkdocs-material/) 构建静态网站。
 
+顺便推荐另一个中文文档（ https://deapskf.github.io/AI-egui-tutorial/ ），写也很不错。但我不知道维护者是谁？
+
 ## 项目介绍
 
 egui是一个用纯 Rust 编写的即时模式 GUI 库，具有以下特点：
@@ -9,10 +11,6 @@ egui是一个用纯 Rust 编写的即时模式 GUI 库，具有以下特点：
 - **简单**：写法直白，没有回调、没有信号槽
 - **快速**：debug 构建下也能达到 60 FPS
 - **可移植**：同一份代码能编译成桌面程序，也能编译成网页（WebAssembly）
-
-创建这个 Github 仓库的缘由：
-
-我正在开发一些需要画面实时更新的软件，于是了解到 Egui 这个即时模式的 GUI 框架。Egui 是有文档的（ https://docs.rs/egui/latest/egui/ ），但全英文让我理解起来十分费劲。网上也没有找到完整、分章节、成体系的现成中文文档，只有“Egui 初体验”这种标题的帖子和官方 README 的中文翻译，显然是不够的。于是我决定自己维护一个中文文档。我一开始什么也不知道，就让 AI 把整个 Egui 的 Github 仓库看一遍，总结出一套文档。这样我就能理解这个 GUI 框架了，也就有能力自己完善这个文档，很好的正向循环。
 
 ### 📖 内容来源
 
