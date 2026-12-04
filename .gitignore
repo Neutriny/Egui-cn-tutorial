@@ -1,0 +1,10 @@
+site
+.idea
+.venv
+
+/examples/src/bin/*
+!/examples/src/bin/playground.rs
+
+/examples/target/
+
+/tmp*/

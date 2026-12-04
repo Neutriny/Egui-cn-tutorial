@@ -1,0 +1,9 @@
+[package]
+name = "egui-playground"
+version = "0.1.0"
+edition = "2024"
+
+# 教程正文里写的版本要和这里保持一致（docs/chapter_2.md 2.1、docs/chapter_12.md 12.5）
+[dependencies]
+eframe = "0.37"
+egui = "0.37"

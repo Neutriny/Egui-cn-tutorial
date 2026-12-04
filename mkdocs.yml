@@ -1,0 +1,99 @@
+site_name: Egui中文教程
+site_url: https://neutriny.github.io/Egui-cn-tutorial/
+site_description: Egui中文教程
+site_author: Neutriny
+
+# index.md 只是跳转到 chapter_1 的入口页，不需要出现在导航里
+not_in_nav: index.md
+
+repo_name: Neutriny/Egui-cn-tutorial
+repo_url: https://github.com/Neutriny/Egui-cn-tutorial
+
+theme:
+  name: material
+  language: zh
+  logo: assets/favicon_2.png
+  favicon: assets/favicon.ico
+  # 关闭 Google Fonts，字体由 stylesheets/extra.css 里的 @font-face 加载本地文件
+  font: false
+  palette:
+    - media: "(prefers-color-scheme)"
+      toggle:
+        icon: material/link
+        name: 切换到浅色模式
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/toggle-switch
+        name: 切换到深色模式
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: black
+      accent: indigo
+      toggle:
+        icon: material/toggle-switch-off
+        name: 跟随系统
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.footer
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.code.annotate
+
+nav:
+  - 立即开始:
+      - 第一章 认识 egui: chapter_1.md
+      - 第二章 快速开始: chapter_2.md
+      - 第三章 即时模式 GUI: chapter_3.md
+      - 第四章 核心概念: chapter_4.md
+      - 第五章 内置控件: chapter_5.md
+      - 第六章 布局: chapter_6.md
+      - 第七章 容器：面板、窗口与滚动区: chapter_7.md
+      - 第八章 文本编辑: chapter_8.md
+      - 第九章 图片: chapter_9.md
+      - 第十章 字体与样式: chapter_10.md
+      - 第十一章 自定义控件: chapter_11.md
+      - 第十二章 eframe 与后端集成: chapter_12.md
+      - 第十三章 实战技巧与常见问题: chapter_13.md
+
+extra_css:
+  - stylesheets/extra.css
+
+extra:
+  homepage: https://github.com/emilk/egui
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/Neutriny
+      name: GitHub
+
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - admonition
+  - pymdownx.details
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+      # 默认 slugify 会把中文锚点整段丢掉（4.5 Sense：... → #45-sense），
+      # 换成 unicode 版后锚点保留中文：#45-sense控件感知什么交互
+      slugify:
+        !!python/object/apply:pymdownx.slugs.slugify
+        kwds:
+          case: lower
+
+plugins:
+  - search
